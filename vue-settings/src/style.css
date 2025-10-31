@@ -1,0 +1,32 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #000; 
+  color: #fff;
+}
+
+#app {
+  margin: 0;
+  padding: 0;
+  text-align: left; 
+  max-width: none; 
+}
+
+.dark-mode {
+  --text-color: #ffffff;
+}
+
+.light-mode {
+  --text-color: #111111;
+}
+
+.privacy-container {
+  color: var(--text-color);
+}
+
